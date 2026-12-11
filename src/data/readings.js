@@ -2,162 +2,222 @@ export const readings = [
   {
     id: "de-la-tierra-a-la-luna",
     title: "De la Tierra a la Luna",
-    subtitle: "Aventura · de Baltimore a la Luna y de vuelta al Pacífico",
-    estimatedMinutes: 12,
+    subtitle: "Aventura clásica · Adaptada al Chimborazo y Pedernales",
+    estimatedMinutes: 16,
     recommendedAge: "Básica superior",
-    author: "Julio Verne",
+    author: "Julio Verne · Adaptación de nombres y lugares al medio ecuatoriano",
     genre: "Aventura",
     status: "available",
     isNew: true,
-    cover: "/images/luna_canon.jpg",
-    tags: ["Luna", "viaje", "Verne"],
+    cover: "/images/luna_cap1_a.jpg",
+    tags: ["Julio Verne", "Chimborazo", "Pedernales", "espacio"],
     skills: ["Literal", "Vocabulario", "Inferencia", "Análisis", "Reflexión"],
-    synopsis: "En 1865, Barbicane y su rival Nicholl dejan sus diferencias para viajar a la Luna junto al intrépido Miguel Ardán. Atrapados en la órbita lunar, deberán confiar el uno en el otro para regresar con vida a la Tierra.",
+    synopsis: "Adaptación al Ecuador de la novela de Julio Verne. Desde las faldas del Chimborazo, Ignacio Barbicane, el capitán Nicolás y el inquieto Miguel Ardán se lanzan al espacio en una cápsula de aluminio y luchan por regresar con vida al mar de Pedernales.",
     chapters: [
       {
         id: 1,
-        title: "Capítulo 1: El club y el cañón",
-        image: {
-          src: "/images/luna_canon.jpg",
-          alt: "Barbicane y Nicholl junto al Columbiad, el cañón enterrado en Tampa con la boca hacia el cielo",
-          caption: "Figura 1: En Tampa fundieron el Columbiad dentro de un hoyo. Nicholl apostó contra Barbicane."
-        },
+        title: "Capítulo 1: El reto del Chimborazo",
+        images: [
+          {
+            src: "/images/luna_cap1_a.jpg",
+            alt: "Ignacio Barbicane señala los planos del cañón y del Chimborazo frente a un desafiante Capitán Nicolás en el salón de Quito",
+            caption: "Figura 1: En Quito, Barbicane defendió sus cálculos mientras el Capitán Nicolás cruzaba los brazos y lanzaba su apuesta."
+          },
+          {
+            src: "/images/luna_cap1_b.jpg",
+            alt: "Obreros y grúas de madera funden el pozo vertical del cañón en las faldas nevadas del Chimborazo bajo la mirada de Barbicane",
+            caption: "Figura 2: En las faldas del Chimborazo, cerca de Guaranda, excavaron el pozo vertical y fundieron las paredes de hierro.",
+            fromParagraph: 6
+          }
+        ],
         content: [
-          "En 1865 terminó la guerra en los Estados Unidos. En Baltimore, los artilleros del Gun Club se quedaron con las manos cruzadas. Habían pasado años disparando cañones y ahora se aburrían sin batallas.",
-          "El presidente del club, Impey Barbicane, era un hombre serio y calculador. Una noche reunió a todos en el salón.",
-          "—La guerra se acabó —dijo Barbicane—. Pero podemos apuntar más alto. Propongo fabricar un cañón gigantesco y disparar una bala a la Luna.",
-          "La sala estalló en aplausos. La noticia dio la vuelta al mundo.",
-          "En Tampa, en medio del campo de la Florida, abrieron un hoyo profundo en la tierra. Vaciaron toneladas de hierro derretido para fundir el cañón directo en el suelo. Lo llamaron el Columbiad. Su boca miraba derechito al cielo.",
-          "Entonces llegó el capitán Nicholl. Nicholl era un militar orgulloso que fabricaba planchas de acero para blindar barcos, y detestaba a Barbicane.",
-          "—Ese cañón no resistirá el disparo —dijo Nicholl frente a la multitud—. Reventará en pedazos y la bala jamás llegará. Apuesto quince mil dólares a que fracasan.",
-          "Barbicane no bajó la mirada.",
-          "—Acepto la apuesta, capitán —respondió—. El Columbiad disparará."
+          "A finales del siglo XIX, tras cerrarse los viejos talleres de artillería, los ingenieros del Club de Ciencias de Quito se morían del aburrimiento. Tenían hornos apagados, toneladas de hierro sin uso y demasiado tiempo libre.",
+          "Una noche, su presidente, Ignacio Barbicane, desenrolló unos planos enormes sobre la mesa de caoba. Era un hombre flaco, de sienes plateadas y mirada de acero, que no hablaba si no tenía un número que lo respaldara.",
+          "—Dejemos de pelear abajo —dijo golpeando el papel con un dedo—. Propongo fundir el cañón más largo del mundo y disparar una cápsula hacia la Luna.",
+          "La sala quedó muda un segundo y luego estalló en murmullos. Al fondo se levantó el capitán Nicolás, un marino seco y orgulloso que fabricaba blindajes de acero para proteger barcos de guerra y no soportaba la fama de Barbicane.",
+          "—Bonito sueño, ingeniero, pero imposible —soltó Nicolás cruzándose de brazos—. Un solo cañonazo lo bastante fuerte para vencer la gravedad aplastaría la cápsula como a un huevo. Apuesto quince mil sucres de oro a que el tubo revienta o el disparo cae en el primer potrero.",
+          "Barbicane no pestañeó. Aceptó la apuesta frente a todos y explicó el truco físico que nadie había pensado. No usarían una sola explosión brutal, sino un tubo profundísimo con cámaras escalonadas que encenderían cargas de impulso una tras otra, acelerando la nave poco a poco para no destrozarla.",
+          "Para ganar altura y empuje natural, escogieron las faldas del volcán Chimborazo, arriba de Guaranda. Estar pegados a la línea ecuatorial les regalaba la velocidad extra del giro de la Tierra, y subir por el páramo les quitaba de encima la parte más espesa del aire.",
+          "Durante meses, decenas de obreros con ponchos de lana levantaron grúas de madera, hornos de ladrillo y poleas en la ladera helada. Excavaron un pozo recto hacia abajo y vaciaron ríos de hierro fundido para formar las paredes del gran tubo.",
+          "Cada tarde, con la neblina pegándole en la cara, Barbicane medía la plomada milímetro a milímetro. Sabía que un error mínimo de ángulo enviaría la cápsula perdida al vacío para siempre."
         ]
       },
       {
         id: 2,
-        title: "Capítulo 2: El pacto de los tres viajeros",
-        image: {
-          src: "/images/luna_viajeros.jpg",
-          alt: "Barbicane, Nicholl y Miguel Ardán frente al proyectil de noche, antes del despegue",
-          caption: "Figura 2: Miguel Ardán detuvo el duelo entre Barbicane y Nicholl. Los tres viajarían juntos."
-        },
+        title: "Capítulo 2: El francés sin miedo y el duelo en el páramo",
+        images: [
+          {
+            src: "/images/luna_cap2_a.jpg",
+            alt: "En el páramo helado frente al Chimborazo, Miguel Ardán abre los brazos entre Barbicane y Nicolás para detener su duelo con pistolas",
+            caption: "Figura 3: Al amanecer en el páramo de Guaranda, Miguel Ardán se metió entre las pistolas con una sonrisa tranquila."
+          },
+          {
+            src: "/images/luna_cap2_b.jpg",
+            alt: "De noche en las faldas del Chimborazo, una enorme columna de fuego impulsa la cápsula plateada mientras la multitud observa con faroles",
+            caption: "Figura 4: La noche del lanzamiento, el Chimborazo rugió y la cápsula de aluminio subió montada sobre una lengua de fuego.",
+            fromParagraph: 7
+          }
+        ],
         content: [
-          "Cuando el cañón estaba listo, llegó un telegrama desde Francia. Un viajero llamado Miguel Ardán mandaba un mensaje insólito: «Llegaré a Tampa. Deseo viajar dentro de la bala».",
-          "Ardán apareció pocos días después. Era alto, sonriente y no le tenía miedo a nada.",
-          "—Una bala vacía es un desperdicio —les dijo al llegar—. Si vamos a la Luna, hay que verla con nuestros propios ojos.",
-          "Ardán convenció a Barbicane de cambiar los planes. Transformaron el proyectil de aluminio en una cabina cerrada: le instalaron tanques de aire, agua, comida para varios meses y colchones en las paredes para soportar el golpe de la salida.",
-          "Pero el odio de Nicholl no se apagaba. La víspera del lanzamiento, Nicholl retó a Barbicane a un duelo a muerte con pistolas en un bosque cercano.",
-          "Justo cuando los dos rivales levantaban las armas, Miguel Ardán salió de entre los árboles y se paró en la mitad.",
-          "—¡Qué tontería matarse por una apuesta! —gritó el francés—. Si tienen tanto coraje, demuéstrenlo de verdad. Dejen las pistolas y suban conmigo a la bala. Conquistemos la Luna juntos.",
-          "Barbicane y Nicholl se miraron fijamente. Guardaron las armas. La vieja rivalidad se convirtió en un desafío compartido.",
-          "La noche del primero de diciembre, miles de personas rodearon el Columbiad. Barbicane, Nicholl y Miguel Ardán entraron en la bala y aseguraron la compuerta de metal.",
-          "Encendieron la carga. La tierra tembló como un terremoto, un trueno de fuego iluminó la noche y el proyectil salió disparado hacia las estrellas."
+          "Cuando el tubo gigante estaba casi listo, llegó un telegrama desde París con apenas diez palabras: «Cambien la bala por cabina. Salgo para Ecuador. Miguel Ardán».",
+          "Tres semanas después bajó de una mula en Guaranda un francés de bigote retorcido, chaqueta de viaje y bufanda roja. No traía instrumentos ni permiso de nadie, pero hablaba con tanta soltura que convenció al club en veinte minutos.",
+          "—¿Mandar un pedazo de metal vacío? Qué desperdicio —dijo Ardán acomodándose el sombrero—. Si vamos a la Luna, hay que ir adentro para mirar por la ventana.",
+          "Rediseñaron la punta del proyectil en aluminio liviano: instalaron tanques de oxígeno, agua dulce, víveres para varias semanas, pistones hidráulicos y colchones llenos de agua en el fondo para amortiguar el golpe de las cámaras de disparo.",
+          "Mientras tanto, el rencor entre Barbicane y Nicolás se había vuelto insoportable. La víspera del lanzamiento, harto de burlas en la prensa, Nicolás retó a Barbicane a un duelo a muerte con pistolas al amanecer en el páramo.",
+          "Justo cuando ambos levantaban las armas bajo el frío del Chimborazo, apareció Miguel Ardán trotando entre los pajonales y se plantó en la mitad con los brazos abiertos.",
+          "—¡Qué falta de imaginación! —se rio Ardán señalando las pistolas—. ¿Van a matarse por una chispa vieja cuando esta noche tenemos la cita más loca de la historia? Guarden esos fierros. Si tienen tanto coraje, súbanse conmigo a la cápsula y arreglen la apuesta arriba.",
+          "Barbicane y Nicolás bajaron los brazos despacio, medio avergonzados y medio picados en su orgullo. Ninguno quiso quedar como cobarde delante del francés. Esa misma tarde entraron los tres a la cabina estrecha, sellaron la escotilla de hierro y se amarraron a las correas sobre los colchones de agua.",
+          "A medianoche, cientos de pobladores con ponchos y faroles rodearon las lomas. El secretario Mateo bajó la palanca eléctrica.",
+          "Las cámaras del cañón detonaron en cadena como un trueno subterráneo que sacudió los cerros. Un pilar de fuego naranja iluminó la nieve del volcán y la cápsula plateada salió disparada hacia las estrellas."
         ]
       },
       {
         id: 3,
-        title: "Capítulo 3: La vuelta a la Luna",
-        image: {
-          src: "/images/luna_vuelta.jpg",
-          alt: "Barbicane, Nicholl y Miguel Ardán flotan dentro de la cabina y miran la Luna por la ventanilla",
-          caption: "Figura 3: La bala fue desviada y empezó a rodear la Luna sin poder descender."
-        },
+        title: "Capítulo 3: Sin piso bajo los pies",
+        images: [
+          {
+            src: "/images/luna_cap3_a.jpg",
+            alt: "Dentro de la cabina remachada, Barbicane, Ardán y Nicolás flotan en ingravidez real rodeados de gotas de agua y la Tierra azul por la ventanilla",
+            caption: "Figura 5: Al despertar del disparo, la gravedad desapareció y hasta el agua formaba esferas en el aire."
+          },
+          {
+            src: "/images/luna_cap3_b.jpg",
+            alt: "Aferrados a los pasamanos metálicos en gravedad cero, los tres miran por la ventanilla pasar muy cerca un bólido ardiente",
+            caption: "Figura 6: Un bólido incandescente pasó rozando la cápsula y les torció el rumbo hacia la Luna.",
+            fromParagraph: 6
+          }
+        ],
         content: [
-          "El estampido de la salida fue tan feroz que los tres hombres cayeron noqueados contra el suelo acolchado. Al despertar, el silencio era total.",
-          "Barbicane fue el primero en incorporarse y ayudó a Nicholl a levantarse. De repente, sintieron que sus pies no tocaban el piso: flotaban en medio de la cabina como plumas en el viento.",
-          "—No hay peso —dijo Nicholl maravillado, mientras revisaba las válvulas de aire—. Barbicane, tenías razón en tus cálculos.",
-          "Se asomaron por las ventanillas redondas de cristal grueso. La Tierra se veía a lo lejos como una esfera azul flotando en la nada, brillante y hermosa.",
-          "Pero el peligro no tardó en llegar. Al cuarto día de viaje, una roca gigante del espacio cruzó a toda velocidad rozando la cabina. No chocó con la nave, pero la gravedad de la roca empujó la bala y le torció el rumbo.",
-          "Ya no iban derecho a chocar contra la superficie lunar. La bala empezó a curvarse y quedó atrapada por la fuerza de gravedad de la Luna.",
-          "Empezaron a rodearla. La vieron a pocos kilómetros: cráteres oscuros, cordilleras de piedra sin nieve y planicies secas, sin árboles, sin mares y sin aire. Llegaron a la cara oculta, donde reinaba una noche helada y eterna.",
-          "Nicholl miró los instrumentos con angustia:",
-          "—Estamos dando vueltas en círculo. No podemos descender y tampoco podemos escapar. Si seguimos así, seremos una luna más para siempre."
+          "El empuje escalonado y los pistones de agua los salvaron de morir aplastados, aunque el sacudón los dejó noqueados varios minutos. Cuando Barbicane abrió los ojos, escuchó un silencio tan limpio que le zumbaban los oídos.",
+          "Se soltó la correa y descubrió que no pesaba nada. Al soltar su libreta, el cuaderno se quedó quieto frente a su nariz. Arriba y abajo dejaron de existir: Barbicane terminó flotando de costado contra la pared acolchada, mientras Nicolás se agarraba de un tubo con cara de espanto y una jarra derramada soltaba gotas redondas como canicas brillantes en el aire.",
+          "Ardán soltó una carcajada y empezó a mover los brazos como si nadara en una piscina invisible, esquivando su propio sombrero de fieltro.",
+          "—¡Miren esto, señores! —gritó el francés dando una vuelta lenta en el aire—. Por primera vez en la vida me siento liviano, aunque sigo igual de cabezón. Capitán Nicolás, atrape esa gota antes de que nos moje el tablero.",
+          "El buen humor duró poco. Al segundo día, Ardán abrió por descuido de más la llave del tanque de oxígeno puro. En minutos, el aire espeso les aceleró el pulso: empezaron a reírse por cualquier tontería, hablar a gritos y marearse sin entender por qué, hasta que Barbicane notó el silbido en la válvula, se lanzó a través de la cabina y cerró el paso con las últimas fuerzas.",
+          "Aún no terminaban de ventilarse cuando un destello blanco cegó las ventanillas redondas. La cabina entera vibró con un zumbido sordo.",
+          "Se aferraron como pudieron a las barras de acero. Por el vidrio grueso vieron pasar un bólido enorme, una roca del espacio encendida por su propia velocidad, que cruzó a pocos metros sin chocarlos.",
+          "—No nos dio —respiró Nicolás mirando los instrumentos con el ceño fruncido—. Pero su masa nos jaló hacia un lado. Ya no vamos directo a la Luna.",
+          "Por la escotilla, la Tierra ya se veía como una bola azul pequeña colgando en la negrura. La nave seguía veloz hacia adelante, pero el camino recto de Barbicane acababa de doblarse."
         ]
       },
       {
         id: 4,
-        title: "Capítulo 4: El regreso",
-        image: {
-          src: "/images/luna_regreso.jpg",
-          alt: "Barbicane, Nicholl y Miguel Ardán celebran con vida sobre la bala que flota en el Pacífico frente a la Susquehanna",
-          caption: "Figura 4: La Susquehanna rescató a los tres viajeros flotando con vida en el océano Pacífico."
-        },
+        title: "Capítulo 4: La noche helada de la cara oculta",
+        images: [
+          {
+            src: "/images/luna_cap4_a.jpg",
+            alt: "La cápsula plateada de aluminio con retrocohetes en la base sobrevuela cráteres lunares abruptos entrando hacia la sombra oscura",
+            caption: "Figura 7: La gravedad lunar capturó la nave, que cruzó los cráteres hacia la oscuridad de la cara oculta."
+          },
+          {
+            src: "/images/luna_cap4_b.jpg",
+            alt: "Con las paredes cubiertas de escarcha blanca, Barbicane revisa su cronómetro, Nicolás conecta los cables y Ardán alumbra con una lámpara",
+            caption: "Figura 8: Helados por dentro, Barbicane midió el segundo exacto mientras Nicolás conectaba los retrocohetes.",
+            fromParagraph: 6
+          }
+        ],
         content: [
-          "La desesperación no venció a los tres amigos. Encerrados en la sombra de la Luna, Barbicane sacó lápiz y papel.",
-          "—Los cohetes de frenado —dijo Barbicane con voz firme—. Si los encendemos en el punto preciso, el empujón romperá el círculo y la gravedad de la Tierra nos jalará de vuelta.",
-          "—Yo preparo las mechas —dijo Nicholl sin dudar—. Confía en mis manos.",
-          "Nicholl revisó cada conexión con cuidado de experto. Miguel Ardán sostenía las linternas y Barbicane contaba los segundos mirando su cronómetro.",
-          "—¡Ahora! —gritó Barbicane.",
-          "Nicholl activó las mechas. Los cohetes rugieron en la base del proyectil. La cabina dio una sacudida tremenda, se desprendió de la órbita de la Luna y tomó impulso hacia el abismo.",
-          "Al cabo de unas horas, la esfera azul de la Tierra empezó a crecer frente a sus ojos. La caída fue vertiginosa.",
-          "El 12 de diciembre, la bala atravesó el cielo como una estrella fugaz y cayó en las aguas del océano Pacífico, levantando una columna de espuma blanca.",
-          "La bala era de aluminio y flotaba como una boya. Muy cerca patrullaba la corbeta Susquehanna, un barco de la marina estadounidense. Al ver el impacto, los marineros botaron lanchas de rescate y remaron hacia el proyectil.",
-          "Abrieron la escotilla desde afuera. Barbicane, Nicholl y Miguel Ardán salieron al aire fresco, mojados y sonrientes, abrazándose como hermanos frente a la ovación de los marineros.",
-          "No habían pisado el suelo lunar, pero habían volado más lejos que nadie y habían vuelto juntos para contarlo."
+          "Al cuarto día, la Luna llenaba toda la ventanilla como un desierto de piedra blanca y muerta. El desvío del bólido impidió que chocaran o alunizaran: la gravedad lunar los atrapó de costado y los puso a rodear el satélite a pocos kilómetros del suelo.",
+          "Pasaron sobre cráteres profundos y cordilleras sin nubes, sin ríos y sin una sola señal de vida. Luego cruzaron la línea donde termina el sol y entraron en la cara oculta.",
+          "La oscuridad fue total. Sin luz solar afuera, el calor de la cabina escapó rápido a través del aluminio. En pocas horas, el vidrio de las ventanillas se cubrió de agujas de escarcha y cada respiro salía como humo blanco.",
+          "Nicolás se frotó las manos moradas frente a los manómetros y dijo la verdad sin adornos:",
+          "—Estamos encerrados en un círculo perfecto alrededor de la Luna. Si no lo rompemos ahora, en dos días moriremos congelados y daremos vueltas aquí hasta el fin del mundo.",
+          "Barbicane, con guantes de lana y los dedos tiesos, sacó su cronómetro de bolsillo y sus hojas de cálculo. Todavía tenían una carta bajo la manga: los retrocohetes de pólvora prensada que habían sujetado en la base para amortiguar un descenso.",
+          "—Si los encendemos justo al salir de la sombra, en el punto más cercano a la Luna —murmuró Barbicane con los dientes apretados—, el empujón estirará la curva y la gravedad de la Tierra nos jalará de vuelta.",
+          "Nicolás se amarró con una correa junto al tablero eléctrico y empezó a pelar y unir los cables de encendido con manos firmes, aunque tiritaba entero. Ardán sostenía en alto una lámpara de bronce para alumbrarle los bornes.",
+          "—¡Apúrate, capitán! —bromeó Ardán soplándose los nudillos—. Si me congelo con esta sonrisa, los astrónomos de Quito van a pensar que me gustó el paseo.",
+          "Barbicane levantó la mano mirando el segundero del reloj. Tres, dos, uno. Nicolás cerró el interruptor. Los retrocohetes rugieron detrás de la base, sacudieron la cápsula como un latigazo y la arrancaron de la trampa lunar."
+        ]
+      },
+      {
+        id: 5,
+        title: "Capítulo 5: Fuego en el cielo y rescate en Pedernales",
+        images: [
+          {
+            src: "/images/luna_cap5_a.jpg",
+            alt: "La cápsula metálica cae envuelta en llamas de reingreso sobre la curvatura del océano Pacífico y la costa ecuatoriana",
+            caption: "Figura 9: Al chocar con la atmósfera sobre el Pacífico, el escudo de la base ardió como un meteoro."
+          },
+          {
+            src: "/images/luna_cap5_b.jpg",
+            alt: "Marineros ayudan a salir por la escotilla a Barbicane, Nicolás y a un sonriente Ardán frente a las palmeras de Pedernales",
+            caption: "Figura 10: Frente a Pedernales, un bote de la corbeta Esmeraldas los rescató vivos entre las olas del Pacífico.",
+            fromParagraph: 6
+          }
+        ],
+        content: [
+          "Tardaron días en caer de regreso hacia la esfera azul, que crecía hora tras hora frente al vidrio. En todo el Ecuador los daban por muertos; los periódicos de Quito y Guayaquil ya habían impreso notas de duelo por los tres viajeros del Chimborazo.",
+          "Pero la trayectoria trazada por Barbicane apuntaba directo al océano Pacífico. Cuando la cápsula rozó las primeras capas de aire a velocidad brutal, la fricción volvió rojo el fondo reforzado de la nave.",
+          "Afuera rugía un río de llamas naranja y chispas que iluminaba las nubes del amanecer. Adentro, la gravedad volvió de golpe multiplicada por cuatro, pegándolos contra los asientos acolchados mientras el metal crujía como si fuera a partirse.",
+          "—¡Aguanten! —gritó Barbicane sintiendo el calor subir por el piso.",
+          "Al bajar de la zona más densa, Nicolás tiró de la palanca manual del paracaídas de lona gruesa. Un tirón seco frenó la caída libre y dejó la cabina balanceándose sobre el azul del mar.",
+          "Segundos después, el cono de aluminio chamuscado golpeó con un estruendo las olas frente a las costas de Pedernales, en Manabí. Se hundió varios metros bajo la espuma y volvió a salir a flote, inclinándose al ritmo del oleaje.",
+          "Muy cerca patrullaba la corbeta Esmeraldas, un buque a vapor de la marina ecuatoriana cuyos vigías habían visto caer la bola de fuego desde el horizonte. Enseguida botaron una lancha de remos hacia la boya metálica humeante.",
+          "Los marineros destrabaron desde afuera la escotilla caliente. Primero asomó Barbicane, tiznado y con las piernas temblando; detrás salió Nicolás, que sin esperar un segundo sacó del bolsillo una bolsa empapada de monedas de oro y se la puso en la mano a su rival, pagando la apuesta entera frente a la tripulación.",
+          "Al final salió Miguel Ardán con la chaqueta abierta, secándose el sudor de la frente bajo el sol feroz del mediodía manabita y soltando una carcajada al mirar las palmeras de la orilla.",
+          "—¡Vaya paseo! —dijo Ardán alzando los brazos al cielo despejado—. Casi nos congelamos en el Chimborazo, tiritamos en la cara oculta de la Luna, nos asamos cayendo del cielo… ¡y resulta que el verdadero horno estaba aquí en Pedernales!"
         ]
       }
     ],
     quiz: [
       {
         id: "q1",
-        question: "¿Qué propone Barbicane a los miembros del Gun Club en Baltimore?",
+        question: "¿Por qué Barbicane decide excavar el cañón en las faldas del volcán Chimborazo?",
         type: "literal",
         options: [
-          { id: "a", text: "Fabricar un cañón gigantesco para disparar una bala a la Luna.", isCorrect: true },
-          { id: "b", text: "Cerrar el club porque ya no tenían armas ni soldados.", isCorrect: false },
-          { id: "c", text: "Construir barcos acorazados para la marina de Florida.", isCorrect: false },
-          { id: "d", text: "Retar a duelo a los científicos de Europa.", isCorrect: false }
+          { id: "a", text: "Para usar la lava del volcán en lugar de pólvora.", isCorrect: false },
+          { id: "b", text: "Para aprovechar el empuje del giro ecuatorial de la Tierra y el aire menos espeso en la altura.", isCorrect: true },
+          { id: "c", text: "Para esconder el proyecto de los periódicos de Guayaquil.", isCorrect: false },
+          { id: "d", text: "Porque el terreno en la costa de Manabí era demasiado rocoso.", isCorrect: false }
         ],
-        explanation: "Barbicane reúne al club y propone fundir un cañón enorme para enviar un proyectil a la Luna."
+        explanation: "En el capítulo 1, Barbicane escoge el Chimborazo porque estar cerca de la línea ecuatorial suma velocidad de rotación y la altura reduce la densidad del aire."
       },
       {
         id: "q2",
-        question: "En el capítulo 4, los viajeros son rescatados por una corbeta. ¿Qué significa esta palabra según el texto?",
+        question: "En el capítulo 3, un «bólido» pasa rozando la cápsula. Según la escena, ¿qué es un bólido?",
         type: "vocabulario",
         options: [
-          { id: "a", text: "Una lancha pequeña de remos.", isCorrect: false },
-          { id: "b", text: "Un barco de la marina militar.", isCorrect: true },
-          { id: "c", text: "Una cápsula espacial de metal.", isCorrect: false },
-          { id: "d", text: "Un telescopio para vigilar el cielo.", isCorrect: false }
+          { id: "a", text: "Una roca espacial que cruza a enorme velocidad y brilla por el calor.", isCorrect: true },
+          { id: "b", text: "El tanque de oxígeno que se abrió por descuido en la cabina.", isCorrect: false },
+          { id: "c", text: "Un reloj de precisión que mide los segundos en el espacio.", isCorrect: false },
+          { id: "d", text: "El bote salvavidas que envía la corbeta en el mar.", isCorrect: false }
         ],
-        explanation: "El texto explica que la Susquehanna era una corbeta, es decir, un barco de la marina estadounidense."
+        explanation: "El relato describe al bólido como una roca del espacio encendida por su velocidad que pasa a pocos metros de la ventanilla."
       },
       {
         id: "q3",
-        question: "¿Por qué la bala no llegó a aterrizar en la superficie de la Luna?",
+        question: "¿Para qué diseñan un tubo con cámaras escalonadas y colchones de agua dentro de la cápsula?",
         type: "inferencial",
         options: [
-          { id: "a", text: "Porque los cohetes se encendieron antes de tiempo.", isCorrect: false },
-          { id: "b", text: "Porque una roca del espacio pasó cerca, desvió su rumbo y la puso a girar alrededor de la Luna.", isCorrect: true },
-          { id: "c", text: "Porque Nicholl saboteó los tanques de aire para ganar su apuesta.", isCorrect: false },
-          { id: "d", text: "Porque Miguel Ardán decidió cambiar de dirección a mitad del camino.", isCorrect: false }
+          { id: "a", text: "Para que los viajeros puedan bañarse durante los días de viaje.", isCorrect: false },
+          { id: "b", text: "Para repartir la aceleración y amortiguar el golpe del disparo, evitando que la fuerza los aplaste.", isCorrect: true },
+          { id: "c", text: "Para apagar el fuego cuando regresen sobre el océano Pacífico.", isCorrect: false },
+          { id: "d", text: "Para generar gravedad artificial mientras orbitan la Luna.", isCorrect: false }
         ],
-        explanation: "El paso cercano de una roca gigante desvió la trayectoria de la bala, provocando que entrara en órbita alrededor de la Luna en lugar de chocar con ella."
+        explanation: "Como advertía el capitán Nicolás, un solo estallido los habría aplastado; las cámaras progresivas y los amortiguadores de agua suavizan el impulso inicial."
       },
       {
         id: "q4",
-        question: "¿Cómo cambia la relación entre Barbicane y Nicholl gracias a la intervención de Miguel Ardán?",
+        question: "¿Qué logra Miguel Ardán con su actitud tanto en el páramo de Guaranda como en los momentos de peligro?",
         type: "analisis",
         options: [
-          { id: "a", text: "Ardán los convence de cancelar el disparo y repartir el dinero de la apuesta.", isCorrect: false },
-          { id: "b", text: "Detiene su duelo a muerte y logra que conviertan su odio en una aventura compartida.", isCorrect: true },
-          { id: "c", text: "Hace que Nicholl renuncie a su oficio para siempre.", isCorrect: false },
-          { id: "d", text: "Provoca que los dos rivales se peleen dentro de la nave.", isCorrect: false }
+          { id: "a", text: "Convence a los dos rivales de abandonar sus planes científicos y volver a Quito.", isCorrect: false },
+          { id: "b", text: "Desarma el orgullo absurdo del duelo con humor y mantiene la calma del grupo cuando el pánico amenaza con paralizarlos.", isCorrect: true },
+          { id: "c", text: "Reemplaza los cálculos de Barbicane por apuestas al azar.", isCorrect: false },
+          { id: "d", text: "Sabotea la válvula de oxígeno para forzar el regreso a la Tierra.", isCorrect: false }
         ],
-        explanation: "Ardán se interpone entre sus pistolas, les hace ver lo absurdo del duelo y los convence de viajar los tres juntos a la Luna."
+        explanation: "Ardán frena el duelo ridículo en el páramo y usa su humor agudo incluso en la cabina helada o al salir en Pedernales para quitar peso al miedo."
       },
       {
         id: "q5",
-        question: "¿Qué nos enseña la forma en que los tres viajeros resuelven el problema de quedar atrapados en la Luna?",
+        question: "Cuando el capitán Nicolás entrega las monedas de oro a Barbicane en la lancha de Pedernales, ¿qué muestra ese gesto sobre ambos personajes?",
         type: "reflexion",
         options: [
-          { id: "a", text: "Que es mejor viajar solo para no discutir en momentos de peligro.", isCorrect: false },
-          { id: "b", text: "Que la ciencia y la valentía no sirven si no hay dinero de por medio.", isCorrect: false },
-          { id: "c", text: "Que dejar los rencores y colaborar en equipo permite superar situaciones que parecen imposibles.", isCorrect: true },
-          { id: "d", text: "Que una apuesta siempre debe cobrarse sin importar las consecuencias.", isCorrect: false }
+          { id: "a", text: "Que lo único que les importaba de todo el viaje era ganar dinero fácil.", isCorrect: false },
+          { id: "b", text: "Que Nicolás reconoce con honor que los cálculos de Barbicane funcionaron, incluso después de haber enfrentado la muerte juntos.", isCorrect: true },
+          { id: "c", text: "Que Barbicane obligó a Nicolás a pagar antes de dejarlo subir al barco.", isCorrect: false },
+          { id: "d", text: "Que la ciencia solo sirve cuando se hace por medio de apuestas públicas.", isCorrect: false }
         ],
-        explanation: "Barbicane y Nicholl olvidan sus diferencias y combinan sus habilidades para encender los cohetes a tiempo y salvar la vida de todos."
+        explanation: "A pesar de haber sobrevivido juntos al frío lunar y al reingreso, Nicolás mantiene su palabra y reconoce frente a los marineros que el proyecto del ingeniero sí llegó hasta la Luna."
       }
     ]
   },
