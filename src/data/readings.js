@@ -2,11 +2,11 @@ export const readings = [
   {
     id: "de-la-tierra-a-la-luna",
     title: "De la Tierra a la Luna",
-    subtitle: "Aventura clásica · Adaptada al Chimborazo y Pedernales",
+    subtitle: "Ciencia ficción clásica · Adaptada al Chimborazo y Pedernales",
     estimatedMinutes: 16,
     recommendedAge: "Básica superior",
     author: "Julio Verne · Adaptación de nombres y lugares al medio ecuatoriano",
-    genre: "Aventura",
+    genre: "Ciencia ficción",
     status: "available",
     isNew: true,
     cover: "/images/luna_cap1_a.jpg",
